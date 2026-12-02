@@ -1980,16 +1980,14 @@ section{position:relative;overflow:hidden}
       </ul>
       <div class="ofr-f">
         <p class="was">Dalam 2 hari, anda dapat ilmu, bahan dan bimbingan untuk menggerakkan produk serta sistem jualan anda.</p>
-        <p class="lux">Pilih harga pendaftaran mengikut tarikh daftar:</p>
+        <p class="lux">Pilih pakej pendaftaran:</p>
         <div class="lad" aria-label="Yuran ikut tarikh daftar">
-          <div class="tier" data-tier="0" data-state="past"><p class="k">Fast Action &middot; sehingga 15 Nov 2026</p><p class="p"><span>RM797</span></p><p class="tst">(dah tamat)</p></div>
-          <div class="tier" data-tier="1" data-state="now"><p class="k">Early Bird &middot; sehingga 30 Nov 2026</p><p class="p"><span>RM897</span></p><p class="tst">(harga sekarang)</p></div>
-          <div class="tier" data-tier="2" data-state="next"><p class="k">Normal Price &middot; sehingga hari kelas</p><p class="p"><span>RM997</span></p><p class="tst">(harga biasa sehingga hari kelas)</p></div>
+          <div class="tier" data-tier="0" data-state="now"><p class="k">Tiket individu</p><p class="p"><span>RM797</span></p><p class="tst">(harga sekarang)</p></div>
         </div>
         <p class="now-l" data-now-l>Jika daftar sekarang</p>
         <div class="now"><small>RM</small><span data-now>797</span></div>
         <p class="jer">hanya RM<span data-now>797</span> jer!</p>
-        <p class="warn" data-warn>Tempat terhad | Kelas Fizikal. Harga seterusnya RM897 selepas 15 Nov 2026.</p>
+        <p class="warn" data-warn>Tempat terhad | Kelas Fizikal. Harga Fast Action RM797.</p>
       </div>
     </div>
   </div>
@@ -2085,7 +2083,7 @@ section{position:relative;overflow:hidden}
 <!-- =================== 16. PRICING: ONE TICKET =================== -->
 <style>
 /* One ticket, the class's only package. Its price and checkout package follow
-   the Malaysia date (see the pricing script): RM897 to 28 Okt, RM997 from 29 Okt. */
+   the Malaysia date (see the pricing script). Current individual ticket: RM797. */
 .tk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1060px;margin:0 auto}.tk{position:relative;max-width:520px;margin:0 auto;width:100%;background:#fff;border-radius:30px;box-shadow:0 8px 0 var(--vio-d),0 34px 70px -30px rgb(124 58 237/.6);border:3px solid var(--vio)}
 .tk-top{border-radius:26px 26px 0 0;padding:24px 24px 20px;background:radial-gradient(120% 120% at 0% 0%,#7c3aed 0%,#3b1587 60%,#26104f 100%);color:#fff;position:relative;overflow:hidden}
 .tk-top::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgb(240 171 252/.35),transparent 70%)}
@@ -2187,7 +2185,7 @@ section{position:relative;overflow:hidden}
       <details class="rv"><summary>Kelas ni sesuai untuk siapa?</summary><div class="ans">Student, bisnes owner, staff, pekerja kerajaan dan orang awam yang nak guna AI untuk bisnes, bahan mengajar atau pendapatan sampingan.</div></details>
       <details class="rv"><summary>Berapa orang dalam satu kelas?</summary><div class="ans">Tempat terhad kerana setiap peserta perlu bimbingan praktikal.</div></details>
       <details class="rv"><summary>Perlu bawa apa?</summary><div class="ans">Laptop sendiri, charger, dan idea produk digital yang anda nak bina. Kalau sudah ada bahan, logo, poster atau produk lama, bawa sekali supaya kita boleh terus gunakan.</div></details>
-      <details class="rv"><summary>Berapa yuran kelas?</summary><div class="ans">Ikut tarikh daftar: Fast Action RM797 sehingga 15 November 2026, Early Bird RM897 sehingga 30 Nov 2026 dan Normal Price RM997 sehingga hari kelas.</div></details>
+      <details class="rv"><summary>Berapa yuran kelas?</summary><div class="ans">Tiket individu RM797. Pendaftaran 2 orang RM1,497.</div></details>
       <details class="rv"><summary>Selepas dua hari, apa yang saya dapat?</summary><div class="ans">Bawa idea produk digital anda dan cuba siapkan sehingga boleh dijual — daripada website dan salespage, sistem order serta payment, sehingga marketing dan launching. Kelas ini mengajar caranya; ia tidak menjanjikan pendapatan.</div></details>
       <details class="rv"><summary>Apa bonus yang saya dapat?</summary><div class="ans">Slaid kelas, prompt kelas dan sijil penyertaan.</div></details>
     </div>
@@ -2276,9 +2274,7 @@ section{position:relative;overflow:hidden}
 (function(){
   var MYT=8*3600*1000;
   var TIERS=[
-    {name:'Fast Action',price:797,id:'FAST_ACTION',until:Date.UTC(2026,10,15,24)-MYT,end:'15 Nov 2026'},
-    {name:'Early Bird',price:897,id:'EARLY_BIRD',until:Date.UTC(2026,11,1,0)-MYT,end:'30 Nov 2026'},
-    {name:'Normal Price',price:997,id:'NORMAL',until:Date.UTC(2026,11,13,24)-MYT,end:'hari kelas'}
+    {name:'Tiket individu',price:797,id:'INDIVIDUAL',until:Date.UTC(2026,11,13,24)-MYT,end:'hari kelas'},
   ];
   var now=Date.now(),cur=-1;
   for(var i=0;i<TIERS.length;i++){if(now<TIERS[i].until){cur=i;break;}}
